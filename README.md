@@ -268,6 +268,16 @@ Alternative web client for Mastodon
 | Javascript required? | 🟥 Yes |
 | API available? | 🟥 No |
 
+#### bloat
+
+A Mastodon client that runs entirely without JavaScript
+
+| Repository     | https://codeberg.org/lime360/bloat |
+| --- | --- |
+| Instances list | 🟥 Not available |
+| Javascript required? | 🟢 No |
+| API available? | 🟥 No |
+
 
 
 
