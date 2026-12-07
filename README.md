@@ -9,6 +9,7 @@ If anything is missing, feel free to open a pull request!
 
 * [DeepL](#deepl)
 * [Facebook](#facebook)
+* [Git (GitHub / GitLab)](#git-github--gitlab)
 * [Google](#google)
 * [Google Translate](#google-translate)
 * [Imgur](#imgur)
@@ -62,6 +63,25 @@ An extensive and functional third party app for Facebook
 | iOS? | 🟥 No |
 
 [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/>](https://f-droid.org/packages/com.pitchedapps.frost) [<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/AllanWang/Frost-for-Facebook/releases/latest)
+
+
+
+
+## Git (GitHub / GitLab)
+
+### Web
+
+#### gitGost
+
+A privacy-first gateway to Git platforms. Explore repositories, create issues and pull requests, and leave comments.
+
+**gitGost also supports Codeberg and Gitea.**
+
+| Repository     | https://github.com/livrasand/gitGost |
+| --- | --- |
+| Instances list | 🟥 Not available (official instance: https://gitgost.livrasand.com) |
+| Javascript required? | 🟥 Yes |
+| API available? | 🟥 No |
 
 
 
