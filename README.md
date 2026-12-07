@@ -8,23 +8,17 @@ If anything is missing, feel free to open a pull request!
 # Table of Contents
 
 * [DeepL](#deepl)
-* [Facebook](#facebook)
 * [Git (GitHub / GitLab)](#git-github--gitlab)
 * [Google](#google)
 * [Google Translate](#google-translate)
 * [Imgur](#imgur)
-* [Instagram](#instagram)
-* [Mastodon](#mastodon)
 * [Medium](#medium)
-* [Odysee](#odysee)
 * [Reddit](#reddit)
 * [Reuters](#reuters)
 * [Spotify](#spotify)
 * [StackOverflow](#stackoverflow)
 * [Telegram](#telegram)
 * [TikTok](#tiktok)
-* [Twitter](#twitter)
-* [Wikipedia](#wikipedia)
 * [Youtube](#youtube)
 * [Youtube Music](#youtube-music)
 
@@ -35,34 +29,16 @@ If anything is missing, feel free to open a pull request!
 
 ### Mobile
 
-#### DeepL Android
+#### DA Translator
 
 Unofficial Android App for DeepL Translator 
 
-| Repository     | https://github.com/sakusaku3939/DeepLAndroid |
+| Repository     | https://github.com/sakusaku3939/DA-Translator |
 | --- | --- |
 | Android? | 🟢 Yes |
 | iOS? | 🟥 No |
 
-[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/>](https://f-droid.org/packages/com.example.deeplviewer) [<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/sakusaku3939/DeepLAndroid/releases/latest)
-
-
-
-
-## Facebook
-
-### Mobile
-
-#### Frost
-
-An extensive and functional third party app for Facebook 
-
-| Repository     | https://github.com/AllanWang/Frost-for-Facebook |
-| --- | --- |
-| Android? | 🟢 Yes |
-| iOS? | 🟥 No |
-
-[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/>](https://f-droid.org/packages/com.pitchedapps.frost) [<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/AllanWang/Frost-for-Facebook/releases/latest)
+[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/>](https://f-droid.org/packages/com.sakusaku3939.datranslator) [<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/sakusaku3939/DA-Translator/releases/latest)
 
 
 
@@ -94,31 +70,11 @@ A privacy-first gateway to Git platforms. Explore repositories, create issues an
 
 4get is a proxy search engine that doesn't suck
 
-| Repository     | https://git.lolcat.ca/lolcat/4get |
+| Repository     | https://git.4rpa.net/lolcat/4get |
 | --- | --- |
 | Instances list | https://4get.ca/instances |
 | Javascript required? | 🟢 No |
 | API available? | 🟥 No |
-
-#### Whoogle
-
-A self-hosted, ad-free, privacy-respecting metasearch engine
-
-| Repository     | https://github.com/benbusby/whoogle-search |
-| --- | --- |
-| Instances list | https://github.com/benbusby/whoogle-search#public-instances= |
-| Javascript required? | 🟢 No |
-| API available? | 🟥 No |
-
-#### LibreX
-
-A privacy respecting free as in freedom meta search engine 
-
-| Repository     | https://github.com/hnhx/librex |
-| --- | --- |
-| Instances list | https://github.com/hnhx/librex#online-instances= |
-| Javascript required? | 🟢 No |
-| API available? | 🟢 Yes |
 
 #### SearXNG
 
@@ -137,21 +93,11 @@ SearXNG is a free internet metasearch engine which aggregates results from vario
 
 ### Web
 
-#### Lingva
-
-Alternative front-end for Google Translate 
-
-| Repository     | https://github.com/TheDavidDelta/lingva-translate |
-| --- | --- |
-| Instances list | https://github.com/TheDavidDelta/lingva-translate#instances=|
-| Javascript required? | 🟥 Yes |
-| API available? | 🟢 Yes |
-
 #### SimplyTranslate
 
-Web Interface for SimplyTranslate built with python and quart https://simplytranslate.org
+A privacy friendly frontend to multiple Translation Engines
 
-| Repository     | https://codeberg.org/SimpleWeb/SimplyTranslate-Web |
+| Repository     | https://codeberg.org/ManeraKai/simplytranslate |
 | --- | --- |
 | Instances list | https://simple-web.org/projects/simplytranslate.html |
 | Javascript required? | 🟥 Yes |
@@ -163,7 +109,7 @@ Web Interface for SimplyTranslate built with python and quart https://simplytran
 
 A simple and lightweight translator that allows you to translate and speak text using Google, Yandex Bing, LibreTranslate and Lingva.
 
-| Repository     | https://github.com/crow-translate/crow-translate |
+| Repository     | https://invent.kde.org/office/crow-translate |
 | --- | --- |
 | Windows? | 🟢 Yes |
 | macOS? | 🟥 No |
@@ -206,29 +152,9 @@ An alternative front-end to GoogleTranslate
 
 Self-hosted frontend for imgur. Rewritten in Go. https://i.bcow.xyz
 
-| Repository     | https://codeberg.org/video-prize-ranch/rimgo |
+| Repository     | https://codeberg.org/rimgo/rimgo |
 | --- | --- |
-| Instances list | https://codeberg.org/video-prize-ranch/rimgo#instances |
-| Javascript required? | 🟢 No |
-| API available? | 🟥 No |
-
-#### Rimgu
-
-Self-hosted frontend for imgur
-
-| Repository     | https://codeberg.org/3np/rimgu |
-| --- | --- |
-| Instances list | 🟥 Not available |
-| Javascript required? | 🟢 No |
-| API available? | 🟢 Yes |
-
-#### Rimgu
-
-Self-hosted frontend for imgur
-
-| Repository     | https://codeberg.org/3np/rimgu |
-| --- | --- |
-| Instances list | 🟥 Not available |
+| Instances list | https://codeberg.org/rimgo/rimgo#instances |
 | Javascript required? | 🟢 No |
 | API available? | 🟥 No |
 
@@ -236,57 +162,21 @@ Self-hosted frontend for imgur
 
 Private front-end for Imgur
 
-| Repository     | https://git.geraldwu.com/gerald/omgur |
+| Repository     | https://gitlab.wuhoo.xyz/jerry/omgur |
 | --- | --- |
 | Instances list | 🟥 Not available |
 | Javascript required? | 🟢 No |
-| API available? | 🟥 No (Included in it's roadmap, https://git.geraldwu.com/gerald/omgur#far-future-roadmap) |
+| API available? | 🟥 No (Included in it's roadmap, https://gitlab.wuhoo.xyz/jerry/omgur#far-future-roadmap) |
 
 #### Imgrs
 
 Private front-end for Imgur
 
-| Repository     | https://git.geraldwu.com/gerald/imgrs |
+| Repository     | https://gitlab.wuhoo.xyz/jerry/imgrs |
 | --- | --- |
 | Instances list | 🟥 Not available |
 | Javascript required? | 🟢 No |
-| API available? | 🟥 No (Included in it's roadmap, https://git.geraldwu.com/gerald/imgrs#far-future-roadmap) |
-
-
-
-
-## Instagram
-
-**Instagram is known to aggresively block alternative frontends. Please help the community by hosting your own service**
-
-### Bibliogram
-
-An alternative front-end for Instagram.
-
-**Bibliogram has been discontinued. Use at your own risk.**
-
-| Repository     | https://sr.ht/~cadence/bibliogram/ |
-| --- | --- |
-| Instances list | https://git.sr.ht/~cadence/bibliogram-docs/tree/master/docs/Instances.md |
-| Javascript required? | 🟢 No |
-| API available? | 🟥 No |
-
-
-
-
-## Mastodon
-
-### Web
-
-#### Pinafore
-
-Alternative web client for Mastodon 
-
-| Repository     | https://github.com/nolanlawson/pinafore |
-| --- | --- |
-| Instances list | 🟥 Not available |
-| Javascript required? | 🟥 Yes |
-| API available? | 🟥 No |
+| API available? | 🟥 No (Included in it's roadmap, https://gitlab.wuhoo.xyz/jerry/imgrs#far-future-roadmap) |
 
 
 
@@ -299,27 +189,10 @@ Alternative web client for Mastodon
 
 An Alternative Medium Frontend
 
-| Repository     | https://sr.ht/~edwardloveall/scribe/ |
+| Repository     | https://sr.ht/~edwardloveall/Scribe/ |
 | --- | --- |
 | Instances list | 🟥 Not available |
 | Javascript required? | 🟢 No |
-| API available? | 🟥 No |
-
-
-
-
-## Odysee
-
-### Web
-
-#### Librarian
-
-An alternative frontend for LBRY/Odysee.
-
-| Repository     | https://codeberg.org/librarian/librarian |
-| --- | --- |
-| Instances list | https://codeberg.org/librarian/librarian#instances |
-| Javascript required? | 🟥 Yes for video playing; 🟢 No for everything else |
 | API available? | 🟥 No |
 
 
@@ -339,42 +212,7 @@ Private front-end for Reddit
 | Javascript required? | 🟢 No |
 | API available? | 🟥 No |
 
-#### Libreddit
-
-**Libreddit has been discontinued. Use [Redlib](#redlib) instead.**
-
-#### Teddit
-
-alternative Reddit front-end focused on privacy https://teddit.net
-
-| Repository     | https://codeberg.org/teddit/teddit |
-| --- | --- |
-| Instances list | https://codeberg.org/teddit/teddit#instances |
-| Javascript required? | 🟢 No |
-| API available? | Yes 🟡 (Unofficial) |
-
-#### Troddit
-
-A web client for Reddit with authenticated logins and a variety of browsing options 
-
-| Repository     | https://github.com/burhan-syed/troddit |
-| --- | --- |
-| Instances list | https://github.com/teddit-net/teddit#instances= |
-| Javascript required? | 🟥 Yes |
-| API available? | 🟥 No |
-
 ### Mobile
-
-#### Stealth
-
-Stealth is an account-free, privacy-oriented, and feature-rich Reddit client.
-
-| Repository     | https://gitlab.com/cosmosapps/stealth |
-| --- | --- |
-| Android? | 🟢 Yes |
-| iOS? | 🟥 No |
-
-  [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/>](https://f-droid.org/packages/com.cosmos.unreddit/)
 
 #### Infinity
 
@@ -388,19 +226,6 @@ A Reddit client for Android
  [<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
      alt="Get it on Google Play"
      height="80">](https://play.google.com/store/apps/details?id=ml.docilealligator.infinityforreddit) [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/>](https://f-droid.org/packages/ml.docilealligator.infinityforreddit/) [<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/Docile-Alligator/Infinity-For-Reddit/releases/latest)
-
-#### Dawn
-
-Here lives the greatest open-source Reddit app 
-
-| Repository     | https://github.com/Tunous/Dawn |
-| --- | --- |
-| Android? | 🟢 Yes |
-| iOS? | 🟥 No |
-
- [<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
-     alt="Get it on Google Play"
-     height="80">](https://play.google.com/store/apps/details?id=me.thanel.dank) [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/>](https://f-droid.org/en/packages/me.thanel.dank) [<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/Tunous/Dawn/releases/latest)
 
 
 
@@ -448,19 +273,19 @@ Dead-simple queue-oriented client for Spotify
 | macOS? | 🟢 Yes |
 | Linux? | 🟥 No |
 
-#### Spot
+#### Riff
 
 Native Spotify client for the GNOME desktop
 
 **A Spotify Premium Account is required**
 
-| Repository     | https://github.com/xou816/spot |
+| Repository     | https://github.com/Riff-Developers/riff |
 | --- | --- |
 | Windows? | 🟥 No |
 | macOS? | 🟥 No |
 | Linux? | 🟢 Yes |
 
-[<img src="https://flathub.org/assets/badges/flathub-badge-en.png" alt="Download on Flathub" height="80">](https://flathub.org/apps/details/dev.alextren.Spot)
+[<img src="https://flathub.org/assets/badges/flathub-badge-en.png" alt="Download on Flathub" height="80">](https://flathub.org/apps/details/dev.diegovsky.Riff)
 
 
 
@@ -475,7 +300,7 @@ View StackOverflow in privacy and without the clutter.
 
 | Repository     | https://github.com/httpjamesm/AnonymousOverflow |
 | --- | --- |
-| Instances list | https://github.com/httpjamesm/AnonymousOverflow?tab=readme-ov-file#clearnet-instances |
+| Instances list | https://github.com/httpjamesm/AnonymousOverflow#instances |
 | Javascript required? | 🟢 No |
 | API available? | 🟥 No |
 
@@ -515,66 +340,6 @@ Open source alternative frontend for TikTok made using PHP
 
 
 
-## Twitter
-
-### Web
-
-#### Nitter
-
-Alternative Twitter front-end
-
-| Repository     | https://github.com/zedeus/nitter |
-| --- | --- |
-| Instances list | https://github.com/zedeus/nitter/wiki/Instances |
-| Javascript required? | 🟢 No |
-| API available? | 🟥 No (Included in it's roadmap, https://github.com/zedeus/nitter#roadmap=)  |
-
-### Mobile
-
-#### Fritter
-
-A privacy-friendly Twitter frontend for mobile devices
-
-| Repository     | https://github.com/jonjomckay/fritter |
-| --- | --- |
-| Android? | 🟢 Yes |
-| iOS? | 🟥 No |
-
- [<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
-     alt="Get it on Google Play"
-     height="80">](https://play.google.com/store/apps/details?id=com.jonjomckay.fritter) [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/>](https://f-droid.org/packages/com.jonjomckay.fritter/) [<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/jonjomckay/fritter/releases/latest)
-
-#### Shitter
-
-Lightweight Twitter app for Android
-
-| Repository     | https://github.com/nuclearfog/Shitter |
-| --- | --- |
-| Android? | 🟢 Yes |
-| iOS? | 🟥 No |
-
-[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/>](https://github.com/nuclearfog/Shitter/releases/latest)
-
-
-
-
-## Wikipedia
-
-### Web
-
-#### Wikiless
-
-A free open source alternative Wikipedia front-end focused on privacy
-
-| Repository     | https://codeberg.org/orenom/wikiless |
-| --- | --- |
-| Instances list | https://codeberg.org/orenom/wikiless#instances |
-| Javascript required? | 🟢 No |
-| API available? | 🟥 No |
-
-
-
-
 ## YouTube
 
 ### Web
@@ -595,7 +360,7 @@ An alternative privacy-friendly YouTube frontend which is efficient by design.
 
 | Repository     | https://github.com/TeamPiped/Piped |
 | --- | --- |
-| Instances list | https://github.com/TeamPiped/Piped/wiki/Instances |
+| Instances list | https://github.com/TeamPiped/documentation/blob/main/content/docs/public-instances/index.md |
 | Javascript required? | 🟥 Yes |
 | API available? | 🟢 Yes |
 
@@ -668,17 +433,6 @@ An alternative frontend for YouTube, for Android. [WIP]
 
   [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/>](https://f-droid.org/en/packages/com.github.libretube/) [<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/libre-tube/LibreTube/releases/latest)
 
-#### uYouPlus
-
-uYou+ is a modified version of uYou (made by @MiRO92) with additional features and mainly made for non jailbroken users! 
-
-| Repository     | https://github.com/qnblackcat/uYouPlus |
-| --- | --- |
-| Android? | 🟥 No |
-| iOS? | 🟢 Yes |
-
-[<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/qnblackcat/uYouPlus/releases/latest)
-
 #### Yattee
 
 Alternative YouTube frontend for iOS (iPhone, iPad), macOS and tvOS (Apple TV) built with Invidious and Piped 
@@ -692,11 +446,11 @@ Alternative YouTube frontend for iOS (iPhone, iPad), macOS and tvOS (Apple TV) b
 
 ### TV
 
-#### SmartTubeNext
+#### SmartTube
 
 Ad free app for watching tube videos on Android TV boxes 
 
-| Repository     | https://github.com/yuliskov/SmartTubeNext |
+| Repository     | https://github.com/yuliskov/SmartTube |
 | --- | --- |
 | AndroidTV? | 🟢 Yes |
 | fireTV? | 🟢 Yes |
@@ -722,44 +476,19 @@ Alternative YouTube frontend for iOS (iPhone, iPad), macOS and tvOS (Apple TV) b
 
 ## Youtube Music
 
-### Web
-
-#### Beatbump
-
-Alternative YouTube Music frontend built with Svelte/SvelteKit 🎧
-
-| Repository     | https://github.com/snuffyDev/Beatbump |
-| --- | --- |
-| Instances list | 🟥 Not available |
-| Javascript required? | 🟥 Yes |
-| API available? | 🟥 No |
-
 ### Desktop
 
-#### Youtube Music
+#### Pear Desktop
 
 YouTube Music Desktop App bundled with custom plugins (and built-in ad blocker / downloader) 
 
-| Repository     | https://github.com/th-ch/youtube-music |
+| Repository     | https://github.com/pear-devs/pear-desktop |
 | --- | --- |
 | Windows? | 🟢 Yes |
 | macOS? | 🟢 Yes |
 | Linux? | 🟢 Yes |
 
-[<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/th-ch/youtube-music/releases/latest)
-
-### Mobile
-
-#### BlackHole
-
-A Music Player App made with Flutter 
-
-| Repository     | https://github.com/Sangwan5688/BlackHole |
-| --- | --- |
-| Android? | 🟢 Yes |
-| iOS? | 🟥 No |
-
-  [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/>](https://f-droid.org/packages/com.shadow.blackhole/) [<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/Sangwan5688/BlackHole/releases/latest)
+[<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/pear-devs/pear-desktop/releases/latest)
 
 
 
