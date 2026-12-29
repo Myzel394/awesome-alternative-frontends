@@ -490,6 +490,18 @@ YouTube Music Desktop App bundled with custom plugins (and built-in ad blocker /
 
 [<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/pear-devs/pear-desktop/releases/latest)
 
+#### Zenith Player
+
+YouTube Music player with its own window and audio engine. Works without an account
+
+| Repository     | https://github.com/tonieninja/zenith-player |
+| --- | --- |
+| Windows? | 🟢 Yes |
+| macOS? | 🟢 Yes |
+| Linux? | 🟢 Yes |
+
+[<img src="https://github.com/machiav3lli/oandbackupx/blob/034b226cea5c1b30eb4f6a6f313e4dadcbb0ece4/badge_github.png" alt="Get it on GitHub" height="80">](https://github.com/tonieninja/zenith-player/releases/latest)
+
 
 
 
